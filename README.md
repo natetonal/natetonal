@@ -1,17 +1,49 @@
-# Hi, I'm Nate
+# Hey, I'm Nate.
 
-I'm a software engineer at Microsoft with 6+ years of experience building software and cloud services.
+I'm a software engineer at Microsoft, currently building AI-powered
+product experiences on Microsoft 365 Copilot. I spend most of my time
+working across React, TypeScript, conversational context, grounding,
+agent execution, and the services that tie everything together.
 
-Today I work on Microsoft 365 Copilot, building AI-powered product experiences with React, TypeScript, and distributed services. Before that, I worked on Azure Communication Services with React, C#/.NET, and Azure.
+Before Copilot, I spent four years on Azure Communication Services
+building distributed systems, APIs, SDK integrations, and customer-facing
+products in C#/.NET and TypeScript.
 
-I enjoy working across product UI and services, exploring ideas through prototypes, and building tools that make technical or creative work easier. Most of my recent professional engineering work lives in private enterprise repositories, so the public projects below are a small sample—not a full picture of my current work.
+I'm happiest when I'm working on something that challenges me to think
+across the entire stack, from how a system is architected to how it
+feels to the person actually using it. I'm particularly fascinated by
+AI, human creativity, emergent systems, and the increasingly blurry
+lines between them.
 
-Before engineering, I spent more than a decade as a professional musician, including work as an Assistant Musical Director with Cirque du Soleil. Music still shapes the kinds of problems I like to work on.
+In a previous life, I spent eleven years playing trombone with
+Cirque du Soleil, five of those as an Assistant Musical Director.
+I've also been a composer, university professor, real estate agent,
+entrepreneur, and, at one point, a professional balloon twister.
 
-## A few projects
+It's been a somewhat unconventional path to software engineering,
+but I wouldn't trade it.
 
-- [Notes Are Not Just Numbers](https://github.com/natetonal/notes-are-not-just-numbers) — A web app for trombone teachers to create customized note-reading and slide-position quizzes.
-- [ScaleExplorer](https://github.com/natetonal/ScaleExplorer) — A Python desktop app for exploring musical scales and exporting them for notation.
-- [Xiangqi](https://github.com/natetonal/xiangqi) — A Python implementation of Chinese chess, including piece movement and game-state logic.
+## Things I've built
+
+Most of my professional work lives behind the walls of Microsoft's
+private repositories. Outside of work, I tend to build things simply
+because I find the problem interesting.
+
+- **[Notes Are Not Just Numbers](https://github.com/natetonal/notes-are-not-just-numbers)** — A full-stack music education platform featuring interactive SVG notation, configurable assessments, automated email delivery, and performance tracking. Built with Next.js, React, TypeScript, and PostgreSQL.
+
+- **[Tonal](https://github.com/natetonal/tonal)** — A digital music marketplace I co-founded and engineered to connect independent musicians directly with their audiences. Built with React, Redux, Express, and Firebase. (Archived)
+
+- **[ScaleExplorer](https://github.com/natetonal/ScaleExplorer)** — A Python application for exploring, searching, and analyzing musical scale structures. An intersection of my rather nerdy interests in music theory and software engineering.
+
+## Currently tinkering with
+
+- **Artificial life** — Computational simulations exploring emergent
+  cellular behavior, molecular interactions, and heritable development.
+- **Agentic AI** — Multi-agent collaboration, persistent context,
+  verification, and the engineering challenges of useful autonomous systems.
+- **Creative technology** — Exploring how software can bring people
+  together to communicate, create, and collaborate.
+
+## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/nate-kimball/)
